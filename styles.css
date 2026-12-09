@@ -1391,7 +1391,7 @@ ol {
 
 .promise-grid {
   display: grid;
-  grid-template-columns: 1.06fr 0.94fr;
+  grid-template-columns: 1fr;
   gap: clamp(36px, 5vw, 74px);
   align-items: center;
 }
