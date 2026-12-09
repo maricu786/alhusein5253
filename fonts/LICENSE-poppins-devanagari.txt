@@ -1,0 +1,11 @@
+Poppins - subset face for this site
+
+Source file: Poppins-Regular.ttf
+Copyright:   Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+Licence:     This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+Licence URL: https://scripts.sil.org/OFL
+
+Only the subset .woff2 ships in fonts/. The upstream project carries the full
+licence text; the URL above is the authoritative copy, and the copyright and
+licence records are also embedded in the font file (name IDs 0, 13, 14 survive
+the subset).

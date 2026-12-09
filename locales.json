@@ -1,0 +1,46 @@
+{
+  "default": "en",
+  "regions": [
+    { "id": "global", "label": { "en": "Global", "ar": "عالمي" } },
+    { "id": "india", "label": { "en": "India", "ar": "الهند" } },
+    { "id": "pakistan", "label": { "en": "Pakistan", "ar": "باكستان" } },
+    { "id": "east-asia", "label": { "en": "East Asia", "ar": "شرق آسيا" } },
+    { "id": "europe", "label": { "en": "Europe", "ar": "أوروبا" } },
+    { "id": "south-america", "label": { "en": "South America", "ar": "أمريكا الجنوبية" } },
+    { "id": "east-africa", "label": { "en": "East Africa", "ar": "شرق أفريقيا" } }
+  ],
+  "locales": [
+    { "code": "en", "slug": "", "native": "English", "label": "EN", "flag": "globe", "dir": "ltr", "script": "Latn", "region": "global", "content": "en", "status": "translated" },
+    { "code": "ar", "slug": "ar.html", "native": "العربية", "label": "ع", "flag": "globe", "dir": "rtl", "script": "Arab", "region": "global", "content": "ar", "status": "translated" },
+
+    { "code": "hi-IN", "slug": "hi", "native": "हिन्दी", "label": "HI", "flag": "in", "dir": "ltr", "script": "Deva", "region": "india", "content": "hi", "status": "translated" },
+    { "code": "bn-IN", "slug": "bn", "native": "বাংলা", "label": "BN", "flag": "in", "dir": "ltr", "script": "Beng", "region": "india", "content": "bn", "status": "translated" },
+    { "code": "gu-IN", "slug": "gu", "native": "ગુજરાતી", "label": "GU", "flag": "in", "dir": "ltr", "script": "Gujr", "region": "india", "content": "gu", "status": "translated" },
+    { "code": "ta-IN", "slug": "ta", "native": "தமிழ்", "label": "TA", "flag": "in", "dir": "ltr", "script": "Taml", "region": "india", "content": "ta", "status": "translated" },
+    { "code": "mr-IN", "slug": "mr", "native": "मराठी", "label": "MR", "flag": "in", "dir": "ltr", "script": "Deva", "region": "india", "content": "mr", "status": "translated" },
+
+    { "code": "ur-PK", "slug": "ur", "native": "اردو", "label": "UR", "flag": "pk", "dir": "rtl", "script": "Arab", "region": "pakistan", "content": "ur", "status": "translated" },
+    { "code": "sd-PK", "slug": "sd", "native": "سنڌي", "label": "SD", "flag": "pk", "dir": "rtl", "script": "Arab", "region": "pakistan", "content": "sd", "status": "translated" },
+    { "code": "ps-PK", "slug": "ps", "native": "پښتو", "label": "PS", "flag": "pk", "dir": "rtl", "script": "Arab", "region": "pakistan", "content": "ps", "status": "translated" },
+    { "code": "fa-IR", "slug": "fa", "native": "فارسی", "label": "FA", "flag": "ir", "dir": "rtl", "script": "Arab", "region": "pakistan", "content": "fa", "status": "translated" },
+
+    { "code": "zh-CN", "slug": "zh", "native": "中文", "label": "ZH", "flag": "cn", "dir": "ltr", "script": "Hans", "region": "east-asia", "content": "zh", "status": "translated" },
+
+    { "code": "fr-FR", "slug": "fr", "native": "Français", "label": "FR", "flag": "fr", "dir": "ltr", "script": "Latn", "region": "europe", "content": "fr", "status": "translated" },
+    { "code": "de-DE", "slug": "de", "native": "Deutsch", "label": "DE", "flag": "de", "dir": "ltr", "script": "Latn", "region": "europe", "content": "de", "status": "translated" },
+    { "code": "el-GR", "slug": "el", "native": "Ελληνικά", "label": "EL", "flag": "gr", "dir": "ltr", "script": "Grek", "region": "europe", "content": "el", "status": "translated" },
+    { "code": "pl-PL", "slug": "pl", "native": "Polski", "label": "PL", "flag": "pl", "dir": "ltr", "script": "Latn", "region": "europe", "content": "pl", "status": "translated" },
+    { "code": "pt-PT", "slug": "pt", "native": "Português", "label": "PT", "flag": "pt", "dir": "ltr", "script": "Latn", "region": "europe", "content": "pt", "status": "translated" },
+    { "code": "es-ES", "slug": "es", "native": "Español", "label": "ES", "flag": "es", "dir": "ltr", "script": "Latn", "region": "europe", "content": "es", "status": "translated" },
+    { "code": "it-IT", "slug": "it", "native": "Italiano", "label": "IT", "flag": "it", "dir": "ltr", "script": "Latn", "region": "europe", "content": "it", "status": "translated" },
+    { "code": "nl-NL", "slug": "nl", "native": "Nederlands", "label": "NL", "flag": "nl", "dir": "ltr", "script": "Latn", "region": "europe", "content": "nl", "status": "translated" },
+    { "code": "ru-RU", "slug": "ru", "native": "Русский", "label": "RU", "flag": "ru", "dir": "ltr", "script": "Cyrl", "region": "europe", "content": "ru", "status": "translated" },
+    { "code": "tr-TR", "slug": "tr", "native": "Türkçe", "label": "TR", "flag": "tr", "dir": "ltr", "script": "Latn", "region": "europe", "content": "tr", "status": "translated" },
+    { "code": "gd-GB", "slug": "gd", "native": "Gàidhlig", "label": "GD", "flag": "gb-sct", "dir": "ltr", "script": "Latn", "region": "europe", "content": "gd", "status": "translated" },
+
+    { "code": "sw-TZ", "slug": "sw", "native": "Kiswahili", "label": "SW", "flag": "tz", "dir": "ltr", "script": "Latn", "region": "east-africa", "content": "sw", "status": "translated" },
+
+    { "code": "pt-BR", "slug": "pt-br", "native": "Português (Brasil)", "label": "PT", "flag": "br", "dir": "ltr", "script": "Latn", "region": "south-america", "content": "pt-br", "status": "translated" },
+    { "code": "es-419", "slug": "es-419", "native": "Español (Latinoamérica)", "label": "ES", "flag": "globe", "dir": "ltr", "script": "Latn", "region": "south-america", "content": "es-419", "status": "translated" }
+  ]
+}

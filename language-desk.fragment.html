@@ -1,0 +1,32 @@
+      <!-- Language desk: build-single-page.mjs removes this whole section unless
+           WITH_TRANSLATE=1, so a plain rebuild stays byte-identical to the live release. -->
+      <section class="section language-desk" id="language-desk">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker" id="ldKicker">Language desk</p>
+            <h2 id="ldTitle">Write to us in your own language.</h2>
+            <p class="section-lede" id="ldLede">
+              Paste your inquiry and it arrives in English at the factory; the answer comes back in yours.
+            </p>
+          </header>
+          <div class="ld-grid">
+            <label class="field ld-field">
+              <span class="field-label" id="ldInLabel">Your message</span>
+              <textarea class="field-input" id="ldInput" rows="5" maxlength="1200"></textarea>
+            </label>
+            <label class="field ld-field">
+              <span class="field-label" id="ldOutLabel">English</span>
+              <textarea class="field-input" id="ldOutput" rows="5" readonly></textarea>
+            </label>
+            <div class="ld-actions">
+              <label class="field ld-lang-field">
+                <span class="field-label" id="ldToLabel">Answer in</span>
+                <input class="field-input" id="ldLang" maxlength="40" placeholder="Swahili" autocomplete="off" />
+              </label>
+              <button class="btn" id="ldSend" type="button">Translate</button>
+              <button class="btn btn-ghost" id="ldSwap" type="button">Use English input</button>
+            </div>
+            <p class="ld-status" id="ldStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>

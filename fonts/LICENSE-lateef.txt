@@ -1,0 +1,11 @@
+Lateef - subset face for this site
+
+Source file: Lateef-Regular.ttf
+Copyright:   Copyright (c) 1994-2025 SIL Global.
+Licence:     Copyright (c) 1994-2025, SIL Global (https://www.sil.org/). This Font Software is licensed under the SIL Open Font License, Version 1.1, with Reserved Font Names "Lateef" and "SIL". This license is copied below, and is also available with an FAQ at: https://openfontlicense.org/
+Licence URL: https://openfontlicense.org/
+
+Only the subset .woff2 ships in fonts/. The upstream project carries the full
+licence text; the URL above is the authoritative copy, and the copyright and
+licence records are also embedded in the font file (name IDs 0, 13, 14 survive
+the subset).
