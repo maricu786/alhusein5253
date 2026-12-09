@@ -2294,7 +2294,7 @@ a.contact-card:hover .contact-icon {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 0.72fr 1fr;
+  grid-template-columns: 1.4fr 0.72fr;
   gap: 48px;
 }
 
